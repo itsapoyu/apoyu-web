@@ -31,3 +31,11 @@ Lane WEB-RESTORE for merge desk 29. Ruling: apoyu.app shows the Sep 2 designed l
 - "53 cards" changed to "Over 50 cards in the launch deck." (the manifest count drifts).
 - "Never sold, never used to train models" and "Ages 13 and up" confirmed by the desk; kept.
 - Re-took all screenshots; checks re-run.
+
+## 2026-12-01, desk 30: share tags (branch web/seo-meta)
+
+- og.png said "A free iOS recovery app" and "Apoyu" (stale since before the Membership law, missed in #5). Re-rendered at 1200x630 from the site's own Fredoka and the This Is Absolutely Fine card art: "One call every morning, on a collectible card. For iPhone and Apple Watch." No price, no free claim.
+- index.html: og:site_name, og:locale, og:image width, height and alt, twitter title, description and image. og:description loses its Oxford comma to match the meta description.
+- 404.html: robots noindex.
+- Copied legal pages, support and privacy.html's title left alone, as the desk asked. Upstream tags for docs/site are listed in the PR body.
+- Rive load strategy unchanged (product call).
